@@ -1,0 +1,15 @@
+{
+  "name": "Bran's Railway Maths",
+  "short_name": "Signal Box Maths",
+  "display": "standalone",
+  "start_url": "./",
+  "background_color": "#F4EBD8",
+  "theme_color": "#7A1F2B",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
